@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[97367,["/kzte-railhub/pr-16/_next/static/chunks/6501d8c7bc6ca15a.js","/kzte-railhub/pr-16/_next/static/chunks/2f236954d6a65e12.js","/kzte-railhub/pr-16/_next/static/chunks/d2154bf9ff562ab5.js","/kzte-railhub/pr-16/_next/static/chunks/f8b6f38bf3ab77b1.js"],"OutletBoundary"]
+3:"$Sreact.suspense"
+0:{"buildId":"r7M530TVmhPkPtxCBaquL","rsc":["$","$1","c",{"children":[["$","main",null,{"style":{"minHeight":"100vh","display":"flex","alignItems":"center","justifyContent":"center","flexDirection":"column","gap":"1rem","textAlign":"center"},"children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"children":"The requested route does not exist in this preview build."}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"loading":null,"isPartial":false}
+4:null
